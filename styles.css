@@ -234,12 +234,20 @@ ul, ol {
   transform: translateY(-2px);
 }
 
-.btn-disabled {
-  background: rgba(61, 220, 132, 0.08);
-  border-color: rgba(61, 220, 132, 0.22);
-  color: var(--green-light);
-  cursor: default;
-  user-select: none;
+.btn-android {
+  background: linear-gradient(135deg, #4ce596 0%, #1fb567 55%, #149652 100%);
+  color: #04150c;
+  box-shadow: 0 12px 28px -10px rgba(40, 200, 120, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.32);
+}
+
+.btn-android:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 36px -12px rgba(40, 200, 120, 0.78), inset 0 1px 0 rgba(255, 255, 255, 0.38);
+  filter: brightness(1.06);
+}
+
+.btn-android:active {
+  transform: translateY(0);
 }
 
 /* ===== Шапка ===== */
@@ -1512,6 +1520,14 @@ code {
   color: var(--text-soft);
   font-size: 0.98rem;
   line-height: 1.65;
+}
+
+.android-copy .install-note {
+  max-width: 660px;
+  margin-top: 14px;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  line-height: 1.55;
 }
 
 .android-actions {
